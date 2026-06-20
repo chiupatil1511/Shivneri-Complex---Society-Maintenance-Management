@@ -1,0 +1,10 @@
+{
+  "name": "Society Maintenance Portal",
+  "description": "A secure resident portal with direct P2P UPI payment integration, invoice ledger views, receipt tracking, and automated reminders.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,282 @@
+{
+  "config": {
+    "name": "Shivneri Complex",
+    "vpa": "gokuldhamcoop@okicici",
+    "treasurerName": "Aatmaram Bhide",
+    "treasurerPhone": "+919820011111"
+  },
+  "flats": [
+    {
+      "id": "A-101",
+      "wing": "A",
+      "flatNo": "101",
+      "residentName": "Jethalal Gada",
+      "phone": "9820012345",
+      "pin": "1234",
+      "monthlyMaintenance": 3000,
+      "email": "jethalal@gadaelectronics.com"
+    },
+    {
+      "id": "A-302",
+      "wing": "A",
+      "flatNo": "302",
+      "residentName": "Taarak Mehta",
+      "phone": "9820054321",
+      "pin": "1111",
+      "monthlyMaintenance": 3000,
+      "email": "taarak@firebrigade.com"
+    },
+    {
+      "id": "B-102",
+      "wing": "B",
+      "flatNo": "102",
+      "residentName": "Dr. Hansraj Hathi",
+      "phone": "9821122334",
+      "pin": "2026",
+      "monthlyMaintenance": 2500,
+      "email": "dr.hathi@fatfree.com"
+    },
+    {
+      "id": "B-201",
+      "wing": "B",
+      "flatNo": "201",
+      "residentName": "Krishnan Iyer",
+      "phone": "9820099887",
+      "pin": "5678",
+      "monthlyMaintenance": 2500,
+      "email": "iyer@research.res"
+    },
+    {
+      "id": "B-303",
+      "wing": "B",
+      "flatNo": "303",
+      "residentName": "Aatmaram Bhide",
+      "phone": "9820011111",
+      "pin": "2222",
+      "monthlyMaintenance": 2500,
+      "email": "bhide.treasurer@gokuldham.com"
+    },
+    {
+      "id": "C-401",
+      "wing": "C",
+      "flatNo": "401",
+      "residentName": "Patrakar Popatlal",
+      "phone": "9820044444",
+      "pin": "0007",
+      "monthlyMaintenance": 2000,
+      "email": "popatlal@toofantax.com"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "INV-2026-04-A-101",
+      "flatId": "A-101",
+      "month": "April 2026",
+      "amount": 3000,
+      "dueDate": "2026-04-10",
+      "status": "PAID",
+      "transactionRef": "TXN98327492",
+      "paidAt": "2026-04-05T11:20:00Z",
+      "approvedAt": "2026-04-06T09:15:00Z",
+      "receiptNo": "REC-2026-001"
+    },
+    {
+      "id": "INV-2026-05-A-101",
+      "flatId": "A-101",
+      "month": "May 2026",
+      "amount": 3000,
+      "dueDate": "2026-05-10",
+      "status": "PAID",
+      "transactionRef": "TXN10293847",
+      "paidAt": "2026-05-08T18:45:00Z",
+      "approvedAt": "2026-05-09T10:00:00Z",
+      "receiptNo": "REC-2026-007"
+    },
+    {
+      "id": "INV-2026-06-A-101",
+      "flatId": "A-101",
+      "month": "June 2026",
+      "amount": 3000,
+      "dueDate": "2026-06-10",
+      "status": "UNPAID"
+    },
+    {
+      "id": "INV-2026-04-A-302",
+      "flatId": "A-302",
+      "month": "April 2026",
+      "amount": 3000,
+      "dueDate": "2026-04-10",
+      "status": "PAID",
+      "transactionRef": "TXN88273921",
+      "paidAt": "2026-04-02T08:10:00Z",
+      "approvedAt": "2026-04-03T14:30:00Z",
+      "receiptNo": "REC-2026-002"
+    },
+    {
+      "id": "INV-2026-05-A-302",
+      "flatId": "A-302",
+      "month": "May 2026",
+      "amount": 3000,
+      "dueDate": "2026-05-10",
+      "status": "PAID",
+      "transactionRef": "TXN88301938",
+      "paidAt": "2026-05-03T09:12:00Z",
+      "approvedAt": "2026-05-03T15:20:00Z",
+      "receiptNo": "REC-2026-008"
+    },
+    {
+      "id": "INV-2026-06-A-302",
+      "flatId": "A-302",
+      "month": "June 2026",
+      "amount": 3000,
+      "dueDate": "2026-06-10",
+      "status": "PAID",
+      "transactionRef": "TXN88390192",
+      "paidAt": "2026-06-05T10:00:00Z",
+      "approvedAt": "2026-06-06T12:00:00Z",
+      "receiptNo": "REC-2026-015"
+    },
+    {
+      "id": "INV-2026-04-B-102",
+      "flatId": "B-102",
+      "month": "April 2026",
+      "amount": 2500,
+      "dueDate": "2026-04-10",
+      "status": "PAID",
+      "transactionRef": "TXN10293849",
+      "paidAt": "2026-04-09T20:30:00Z",
+      "approvedAt": "2026-04-10T09:00:00Z",
+      "receiptNo": "REC-2026-003"
+    },
+    {
+      "id": "INV-2026-05-B-102",
+      "flatId": "B-102",
+      "month": "May 2026",
+      "amount": 2500,
+      "dueDate": "2026-05-10",
+      "status": "PENDING",
+      "transactionRef": "TXN77391039",
+      "paidAt": "2026-06-02T15:22:00Z"
+    },
+    {
+      "id": "INV-2026-06-B-102",
+      "flatId": "B-102",
+      "month": "June 2026",
+      "amount": 2500,
+      "dueDate": "2026-06-10",
+      "status": "UNPAID"
+    },
+    {
+      "id": "INV-2026-04-B-201",
+      "flatId": "B-201",
+      "month": "April 2026",
+      "amount": 2500,
+      "dueDate": "2026-04-10",
+      "status": "PAID",
+      "transactionRef": "TXN33849102",
+      "paidAt": "2026-04-05T09:30:00Z",
+      "approvedAt": "2026-04-06T14:20:00Z",
+      "receiptNo": "REC-2026-004"
+    },
+    {
+      "id": "INV-2026-05-B-201",
+      "flatId": "B-201",
+      "month": "May 2026",
+      "amount": 2500,
+      "dueDate": "2026-05-10",
+      "status": "PAID",
+      "transactionRef": "TXN33984029",
+      "paidAt": "2026-05-09T14:15:00Z",
+      "approvedAt": "2026-05-10T11:15:00Z",
+      "receiptNo": "REC-2026-009"
+    },
+    {
+      "id": "INV-2026-06-B-201",
+      "flatId": "B-201",
+      "month": "June 2026",
+      "amount": 2500,
+      "dueDate": "2026-06-10",
+      "status": "UNPAID"
+    },
+    {
+      "id": "INV-2026-04-B-303",
+      "flatId": "B-303",
+      "month": "April 2026",
+      "amount": 2500,
+      "dueDate": "2026-04-10",
+      "status": "PAID",
+      "transactionRef": "TXN44839201",
+      "paidAt": "2026-04-01T07:30:00Z",
+      "approvedAt": "2026-04-01T08:00:00Z",
+      "receiptNo": "REC-2026-005"
+    },
+    {
+      "id": "INV-2026-05-B-303",
+      "flatId": "B-303",
+      "month": "May 2026",
+      "amount": 2500,
+      "dueDate": "2026-05-10",
+      "status": "PAID",
+      "transactionRef": "TXN44920394",
+      "paidAt": "2026-05-01T07:45:00Z",
+      "approvedAt": "2026-05-01T08:30:00Z",
+      "receiptNo": "REC-2026-010"
+    },
+    {
+      "id": "INV-2026-06-B-303",
+      "flatId": "B-303",
+      "month": "June 2026",
+      "amount": 2500,
+      "dueDate": "2026-06-10",
+      "status": "PAID",
+      "transactionRef": "TXN55029302",
+      "paidAt": "2026-06-01T07:50:00Z",
+      "approvedAt": "2026-06-01T08:20:00Z",
+      "receiptNo": "REC-2026-016"
+    },
+    {
+      "id": "INV-2026-04-C-401",
+      "flatId": "C-401",
+      "month": "April 2026",
+      "amount": 2000,
+      "dueDate": "2026-04-10",
+      "status": "UNPAID"
+    },
+    {
+      "id": "INV-2026-05-C-401",
+      "flatId": "C-401",
+      "month": "May 2026",
+      "amount": 2000,
+      "dueDate": "2026-05-10",
+      "status": "UNPAID"
+    },
+    {
+      "id": "INV-2026-06-C-401",
+      "flatId": "C-401",
+      "month": "June 2026",
+      "amount": 2000,
+      "dueDate": "2026-06-10",
+      "status": "UNPAID"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "NOT-001",
+      "flatId": "C-401",
+      "month": "April 2026",
+      "channel": "SMS",
+      "status": "Delivered",
+      "message": "Hello Popatlal, April maintenance bill of ₹2000 is outstanding. Please pay.",
+      "timestamp": "2026-04-12T10:00:00Z"
+    },
+    {
+      "id": "NOT-002",
+      "flatId": "C-401",
+      "month": "May 2026",
+      "channel": "WhatsApp",
+      "status": "Delivered",
+      "message": "Popatlal, May bill outstanding. Avoid late penalties. Shivneri Complex.",
+      "timestamp": "2026-05-15T12:30:00Z"
+    }
+  ]
+}
